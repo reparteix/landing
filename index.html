@@ -8,6 +8,7 @@
   <meta name="description" content="Apunta qui ha pagat i mira qui deu a qui. Reparteix desa les despeses al teu dispositiu, sense crear cap compte." />
   <link rel="canonical" href="https://reparteix.cat/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/brand.css" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://reparteix.cat/" />
   <meta property="og:site_name" content="Reparteix" />
@@ -84,12 +85,9 @@
       --white: #fff;
       --ink: #171717;
       --muted: #525252;
-      --brand: #383390;
-      --brand-strong: #28236d;
-      --brand-wash: #efedff;
       --line: #dedede;
-      --focus: #383390;
-      --primary: #18181b;
+      --focus: var(--brand);
+      --primary: var(--brand);
       --radius: .625rem;
       --page: 70rem;
       --gutter: clamp(1rem, 3.5vw, 2rem);
@@ -128,14 +126,14 @@
     .menu-toggle, .button { display: inline-flex; align-items: center; justify-content: center; min-block-size: 2.75rem; padding: .55rem .95rem; border-radius: calc(var(--radius) - 2px); border: 1px solid var(--primary); font-weight: 650; text-decoration: none; }
     .menu-toggle { background: var(--white); border-color: var(--line); color: var(--ink); cursor: pointer; gap: .5rem; }
     .button { background: var(--primary); color: var(--white); }
-    .button:hover { color: var(--white); background: #303035; }
+    .button:hover { color: var(--white); background: var(--brand-strong); border-color: var(--brand-strong); }
     .hero-field { background: var(--brand-strong); color: var(--white); --focus: var(--white); }
     .hero { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: clamp(2rem, 6vw, 5.25rem); padding-block: clamp(2rem, 7vw, 6.75rem); }
     .hero p { margin-block-start: 1rem; color: var(--brand-wash); font-size: clamp(1rem, 1.9vw, 1.2rem); max-inline-size: 43ch; }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.25rem; margin-block-start: 1.15rem; }
     .actions a:not(.button) { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
-    .hero .button { background: var(--white); border-color: var(--white); color: var(--brand-strong); }
-    .hero .button:hover { background: var(--brand-wash); }
+    .hero .button { background: var(--brand-wash); border-color: var(--brand-wash); color: var(--brand-strong); }
+    .hero .button:hover { background: var(--white); border-color: var(--white); }
     .hero .actions a:not(.button) { color: var(--white); }
     .hero-preview {
       position: relative; margin-inline: auto; inline-size: min(100%, 23rem);
@@ -230,7 +228,7 @@
           </div>
         </div>
         <figure class="hero-preview">
-          <img src="assets/roma-despeses.jpg" width="585" height="590" alt="Pantalla del grup Viatge a Roma: l’Anna ha pagat 48 € de pizza per a quatre persones." fetchpriority="high" />
+          <img src="assets/roma-despeses.jpg" width="585" height="621" alt="Pantalla del grup Viatge a Roma: l’Anna ha pagat 48 € de pizza per a quatre persones." fetchpriority="high" />
           <figcaption><strong>Viatge a Roma</strong> · Exemple amb dades fictícies</figcaption>
         </figure>
       </div>
@@ -244,13 +242,13 @@
             <span class="step-number" aria-hidden="true">01</span>
             <h3>L’Anna paga 48 €</h3>
             <p>Al grup del viatge, apunta la pizza i indica qui hi participa.</p>
-            <img class="step-shot" src="assets/roma-despeses.jpg" width="585" height="590" alt="" loading="lazy" decoding="async" />
+            <img class="step-shot" src="assets/roma-despeses.jpg" width="585" height="621" alt="" loading="lazy" decoding="async" />
           </li>
           <li>
             <span class="step-number" aria-hidden="true">02</span>
             <h3>El grup ho reparteix</h3>
             <p>Són quatre: a parts iguals, a cadascú li toquen 12 €.</p>
-            <img class="step-shot" src="assets/roma-balancos.jpg" width="585" height="620" alt="Balanç del grup: l’Anna té 36 € a favor i cadascuna de les altres tres persones deu 12 €." loading="lazy" decoding="async" />
+            <img class="step-shot" src="assets/roma-balancos.jpg" width="585" height="617" alt="Balanç del grup: l’Anna té 36 € a favor i cadascuna de les altres tres persones deu 12 €." loading="lazy" decoding="async" />
           </li>
           <li>
             <span class="step-number" aria-hidden="true">03</span>
